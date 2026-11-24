@@ -122,5 +122,39 @@ def main() -> int:
     return 0
 
 
+def _kapi() -> None:
+    """Yanlışlıkla çalıştırmaya karşı kapı.
+
+    **24 Kas 2026'da kondu, bir kez tetiklendikten sonra.** Site artık
+    Astro ile üretiliyor (`npm run build`, `astro.config.mjs` →
+    `outDir: './docs'`). Bu betik AYNI klasörü yazıyor ama çıktısı
+    Astro'nunkiyle aynı değil: çalıştırıldığında `_astro/`, fontlar,
+    ikonlar, `robots.txt`, site haritaları, `404.html`, `hakkimizda.html`,
+    `iletisim.html`, `uygulamalar.html` ve `kademe/destek.html` dahil
+    yirmiden fazla dosya siliniyor.
+
+    En kötüsü `destek.html`: uygulamanın `SUPPORT_URL`'si oraya bakıyor ve
+    App Store inceleme sayfasında bağlantı olarak duruyor. Yani bu betiği
+    bir kez çalıştırıp `git`e bakmadan yayımlamak, inceleme sırasında
+    açılan destek adresini 404 yapar.
+
+    Betik yine de silinmedi: Astro'dan önceki çıktının nasıl üretildiğini
+    gösteren tek kayıt bu. Çalıştırmak için bilerek bir bayrak gerekiyor.
+    """
+    if "--eski-yolu-biliyorum" in sys.argv:
+        return
+    print(__doc__, file=sys.stderr)
+    print(
+        "DURDURULDU. Site Astro ile üretiliyor: `npm run build`.\n"
+        "Bu betik docs/ altındaki Astro çıktısını siler (fontlar, ikonlar,\n"
+        "robots.txt, site haritaları, kademe/destek.html dahil).\n"
+        "Gerçekten eski yolu çalıştıracaksan: "
+        "python3 build.py --eski-yolu-biliyorum",
+        file=sys.stderr,
+    )
+    raise SystemExit(2)
+
+
 if __name__ == "__main__":
+    _kapi()
     raise SystemExit(main())
