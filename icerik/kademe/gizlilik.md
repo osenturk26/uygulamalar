@@ -3,7 +3,7 @@ title: "Kademe Gizlilik Politikası"
 aciklama: "Kademe uygulamasının hangi verileri işlediği. Kısa cevap: sayaç okumalarınız varsayılan olarak cihazınızdan çıkmaz."
 ---
 
-**Son güncelleme:** 18 Kasım 2026
+**Son güncelleme:** 24 Kasım 2026
 
 Bu metin Kademe uygulamasının hangi verileri işlediğini anlatır. Kısa cevap:
 **sayaç okumalarınız varsayılan olarak cihazınızdan çıkmaz.**
@@ -25,9 +25,23 @@ yapılır. Bunun için internet bağlantısı gerekmez.
 
 ## 2. Bildirimler
 
-Limit uyarıları cihazınızda hesaplanır ve cihazınızda zamanlanır. Bildirim
-göndermek için verileriniz hiçbir yere iletilmez; sunucudan gelen bir bildirim
-yoktur. Bildirim izni vermezseniz uygulamanın geri kalanı normal çalışır.
+Uygulamada iki ayrı bildirim var ve ikisi farklı çalışıyor.
+
+**Limit uyarıları** cihazınızda hesaplanır ve cihazınızda zamanlanır. Eşiğe
+yaklaştığınızı söyleyen uyarıyı üreten şey sizin okumalarınızdır ve o hesap
+telefonunuzdan çıkmaz. Bu uyarılar için sunucuya hiçbir şey gönderilmez.
+
+**Duyurular** sunucudan gelir. BOTAŞ kademe limitlerini yıl içinde revize
+ediyor, fiyatlar değişiyor, yeni sürüm çıkıyor; bunları size iletebilmemiz
+için telefonunuzun Apple'dan aldığı bildirim jetonunu sunucumuzda saklamamız
+gerekiyor. Duyurular **varsayılan olarak kapalıdır**. Açtığınızda saklanan
+şey şudur: bildirim jetonu, platform (iOS), uygulama sürümü ve dil. Okuma
+değerleriniz, sayaç bilgileriniz ve iliniz duyuru için gönderilmez; duyuru
+herkese aynı gider.
+
+Duyuruları **Ayarlar → Bildirimler** bölümünden kapatabilirsiniz;
+kapattığınızda bildirim jetonu sunucudan silinir. Bildirim izni vermezseniz
+uygulamanın geri kalanı normal çalışır.
 
 ## 3. İsteğe bağlı: yedekleme ve senkronizasyon
 
@@ -122,6 +136,9 @@ gönderilmez.
   Ayarlar'dan sayacı ve okumaları tek tek de silebilirsiniz.
 - **Yedeklenen veriler:** Yedeklemeyi kapatmak eşitlemeyi durdurur, sunucudaki
   kopyayı silmez.
+- **Bildirim jetonu:** Duyuruları kapattığınızda sunucudan silinir.
+  Uygulamayı silmeniz jetonu Apple tarafında geçersiz kılar; bunu ilk duyuru
+  denemesinde öğrenir ve jetonu o anda sileriz.
 - **Hesabınızı silmek:** Hesabınızı ve sunucuda tutulan verilerinizin tamamını
   uygulamanın içinden silebilirsiniz: **Ayarlar → Hesap ve yedekleme →
   Hesabı sil**. Silme hemen gerçekleşir, geri alınamaz ve bir talep sırası
