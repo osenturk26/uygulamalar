@@ -4,7 +4,7 @@ baslik: "Kademe Gizlilik Politikası"
 aciklama: "Kademe uygulamasının hangi verileri işlediği. Kısa cevap: sayaç okumalarınız varsayılan olarak cihazınızdan çıkmaz."
 ustBaslik: "Kademe"
 ---
-**Son güncelleme:** 24 Kasım 2026
+**Son güncelleme:** 1 Aralık 2026
 
 Bu metin Kademe uygulamasının hangi verileri işlediğini anlatır. Kısa cevap:
 **sayaç okumalarınız varsayılan olarak cihazınızdan çıkmaz.**
@@ -42,9 +42,13 @@ telefonunuzdan çıkmaz. Bu uyarılar için sunucuya hiçbir şey gönderilmez.
 ediyor, fiyatlar değişiyor, yeni sürüm çıkıyor; bunları size iletebilmemiz
 için telefonunuzun Apple'dan aldığı bildirim jetonunu sunucumuzda saklamamız
 gerekiyor. Duyurular **varsayılan olarak kapalıdır**. Açtığınızda saklanan
-şey şudur: bildirim jetonu, platform (iOS), uygulama sürümü ve dil. Okuma
-değerleriniz, sayaç bilgileriniz ve iliniz duyuru için gönderilmez; duyuru
-herkese aynı gider.
+şey şudur: bildirim jetonu, platform (iOS), uygulama sürümü, dil ve Pro
+aboneliğinizin olup olmadığı. Okuma değerleriniz, sayaç bilgileriniz ve
+iliniz duyuru için gönderilmez.
+
+Abonelik bilgisinin tek işi şu: Pro'yu anlatan ya da indirim duyuran bir
+mesajı, zaten abone olan kişiye göndermemek. Limit değişikliği, fiyat
+değişikliği ve yeni sürüm duyuruları herkese aynı gider.
 
 Duyuruları **Ayarlar → Bildirimler** bölümünden kapatabilirsiniz;
 kapattığınızda bildirim jetonu sunucudan silinir. Bildirim izni vermezseniz
@@ -151,7 +155,9 @@ gönderilmez.
   kopyayı silmez.
 - **Bildirim jetonu:** Duyuruları kapattığınızda sunucudan silinir.
   Uygulamayı silmeniz jetonu Apple tarafında geçersiz kılar; bunu ilk duyuru
-  denemesinde öğrenir ve jetonu o anda sileriz.
+  denemesinde öğrenir ve jetonu o anda sileriz. Kaydın geri kalanı (anonim
+  kimliğiniz, uygulama sürümü, abonelik durumu) hesabınızı silene kadar
+  durur.
 - **Hesabınızı silmek:** Hesabınızı ve sunucuda tutulan verilerinizin tamamını
   uygulamanın içinden silebilirsiniz: **Ayarlar → Hesap ve yedekleme →
   Hesabı sil**. Silme hemen gerçekleşir, geri alınamaz ve bir talep sırası
@@ -173,7 +179,7 @@ toplama yoktur; veri satın alınmaz, başka kaynaklardan derlenmez.
 | Sayaç bilgisi ve okumalar | Siz girersiniz | Kota hesabı — sözleşmenin ifası |
 | Yedeklenen kopya | Siz açarsanız | Verinizi geri yükleyebilmeniz — açık rızanız |
 | Fatura PDF'i / fotoğraf | Siz seçip yüklersiniz | Sayıları okuyup size döndürmek — açık rızanız |
-| Abonelik durumu | Mağazadan gelir | Pro erişimi — sözleşmenin ifası |
+| Abonelik durumu | Mağazadan gelir | Pro erişimi (sözleşmenin ifası); duyuru açıksa abonelik duyurusunu size göndermemek (açık rızanız) |
 
 Yedekleme ve fotoğraftan okuma **varsayılan olarak kapalıdır**; siz
 açmadıkça bu veriler hiç işlenmez. İstediğiniz zaman kapatabilirsiniz.
