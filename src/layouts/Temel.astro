@@ -1,6 +1,6 @@
 ---
 import '../styles/global.css';
-import { site } from '../data/site.js';
+import { site, uygulamalar } from '../data/site.js';
 import Logo from '../components/Logo.astro';
 
 interface Props {
@@ -77,14 +77,19 @@ const yil = new Date().getFullYear();
         <p class="etiket">İletişim</p>
         <p><!--email_off--><a href={`mailto:${site.eposta}`}>{site.eposta}</a><!--/email_off--></p>
       </div>
-      <div>
-        <p class="etiket">Kademe</p>
-        <p class="alt__liste">
-          <a href="/kademe/destek.html">Destek</a>
-          <a href="/kademe/gizlilik.html">Gizlilik</a>
-          <a href="/kademe/kullanim-kosullari.html">Koşullar</a>
-        </p>
-      </div>
+      {/* Uygulama başına bir sütun, listeden türüyor. Elle yazılsaydı
+          üçüncü uygulamada biri unutulurdu — ve unutulan şey mağazaların
+          zorunlu tuttuğu gizlilik bağlantısı olurdu. */}
+      {uygulamalar.map((u) => (
+        <div>
+          <p class="etiket">{u.ad}</p>
+          <p class="alt__liste">
+            <a href={`/${u.slug}/destek.html`}>Destek</a>
+            <a href={`/${u.slug}/gizlilik.html`}>Gizlilik</a>
+            <a href={`/${u.slug}/kullanim-kosullari.html`}>Koşullar</a>
+          </p>
+        </div>
+      ))}
     </div>
     <div class="kabuk alt__telif">
       <p>© {yil} {site.ad}</p>

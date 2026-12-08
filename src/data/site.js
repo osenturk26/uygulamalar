@@ -21,6 +21,18 @@ export const uygulamalar = [
     appStore: null,
     playStore: null,
   },
+  {
+    slug: 'superbasket',
+    ad: 'Super Basket',
+    altBaslik: 'Arcade Basketbol',
+    ozet:
+      'Topu geri çek, bırak, yukarıdaki potaya at. Girerse top orada ' +
+      'durur ve bir üstteki potaya atarsın — sonsuz dikey tırmanış.',
+    ikon: '/uygulamalar/superbasket/ikon.png',
+    durum: 'yakinda', // 'yayinda' olunca mağaza bağlantıları açılır
+    appStore: null,
+    playStore: null,
+  },
 ];
 
 /* Adres uygulamanın klasör adından türüyor: kademe@gnomonstudio.com.
