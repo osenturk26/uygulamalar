@@ -1,0 +1,6 @@
+# Gnomon Studio — app-ads.txt (IAB Tech Lab)
+# Uygulamalarımızın reklam envanterini satma yetkisi olan tarafların listesi.
+# Bu dosya sitenin KÖKÜNDE durmak zorunda: tarayıcılar gnomonstudio.com/app-ads.txt
+# adresine bakıyor ve adresi App Store'daki geliştirici URL'sinden buluyor.
+# Satır AdMob panelinden alındı (Uygulamalar → app-ads.txt), 9 Aralık 2026.
+google.com, pub-1997421161537212, DIRECT, f08c47fec0942fa0
