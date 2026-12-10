@@ -4,12 +4,14 @@ baslik: "Super Basket Gizlilik Politikası"
 aciklama: "Super Basket oyununun hangi verileri işlediği. Kısa cevap: hesap yok, sunucumuz yok, ilerlemeniz cihazınızdan çıkmaz. Dışarı çıkan tek şey reklam kimliğiniz."
 ustBaslik: "Super Basket"
 ---
-**Son güncelleme:** 8 Aralık 2026
+**Son güncelleme:** 10 Aralık 2026
 
 Bu metin Super Basket oyununun hangi verileri işlediğini anlatır. Kısa
 cevap: **hesap yok, bizim bir sunucumuz yok, oyun ilerlemeniz cihazınızdan
 çıkmaz.** Dışarı çıkan tek şey reklam kimliğiniz ve onu alan biz değiliz,
 reklamları gösteren Google.
+
+*In English:* [privacy policy](/superbasket/privacy.html)
 
 ---
 
@@ -67,8 +69,9 @@ Google'ın bu veriyi nasıl kullandığı:
 - **iOS:** İlk turun ardından izleme izni sorulur. **Hayır derseniz oyun
   aynen çalışır** — reklamlar yalnızca daha genel olur, sayısı artmaz.
 - **Avrupa Ekonomik Alanı, İngiltere ve İsviçre:** Yasa gereği ilk açılışta
-  bir onay ekranı çıkar. Seçiminizi sonradan değiştirmek için
-  **Market → Gizlilik Seçenekleri**.
+  bir onay ekranı çıkar. Seçiminizi sonradan değiştirmek için **ana menüdeki
+  GİZLİLİK SEÇENEKLERİ** bağlantısı. Bu bağlantı yalnız düzenlemenin geçerli
+  olduğu bölgelerde görünür.
 - **Android:** Reklam kimliğini Ayarlar → Google → Reklamlar bölümünden
   sıfırlayabilir ya da tamamen silebilirsiniz.
 - **Herkes:** Markette **"Reklamları Kaldır"** satın alınırsa banner ve tam

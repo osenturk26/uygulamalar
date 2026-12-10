@@ -8,15 +8,27 @@ interface Props {
   aciklama?: string;
   /** Sayfa başlığına site adı eklensin mi (ana sayfada gereksiz) */
   cipli?: boolean;
+  /** Sayfanın dili. Varsayılan 'tr'; İngilizce yasal metinler 'en' veriyor. */
+  dil?: 'tr' | 'en';
 }
 
-const { baslik, aciklama, cipli = true } = Astro.props;
+const { baslik, aciklama, cipli = true, dil = 'tr' } = Astro.props;
+
+/* Site Türkçe, tek tük sayfa İngilizce. Çerçeve (menü, alt bilgi) ÇEVRİLMİYOR
+ * ve bu bilerek: bağlantılar Türkçe sayfalara gidiyor, "About" yazıp Türkçe
+ * metin açmak okuyucuya verilmiş yanlış bir söz olurdu. Doğru HTML karşılığı
+ * karma dilli belge: kök `lang` sayfanın dili, Türkçe parçalar `lang="tr"` ile
+ * işaretli. Ekran okuyucu her parçayı kendi telaffuz kurallarıyla okuyor. */
+const yabanci = dil !== 'tr';
+const cerceveDili = yabanci ? 'tr' : undefined;
+const atlaMetni = yabanci ? 'Skip to content' : 'İçeriğe geç';
+const ogYerel = yabanci ? 'en_US' : 'tr_TR';
 const tamBaslik = cipli ? `${baslik} · ${site.ad}` : baslik;
 const yil = new Date().getFullYear();
 ---
 
 <!doctype html>
-<html lang="tr">
+<html lang={dil}>
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -27,7 +39,7 @@ const yil = new Date().getFullYear();
   <meta property="og:title" content={tamBaslik} />
   {aciklama && <meta property="og:description" content={aciklama} />}
   <meta property="og:type" content="website" />
-  <meta property="og:locale" content="tr_TR" />
+  <meta property="og:locale" content={ogYerel} />
   <meta property="og:image" content={new URL('/og.png', Astro.site)} />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
@@ -44,9 +56,9 @@ const yil = new Date().getFullYear();
   />
 </head>
 <body>
-  <a class="atla" href="#icerik">İçeriğe geç</a>
+  <a class="atla" href="#icerik">{atlaMetni}</a>
 
-  <header class="ust">
+  <header class="ust" lang={cerceveDili}>
     <div class="kabuk ust__ic">
       <a class="marka" href="/">
         <Logo boyut={25} sinif="marka__im" />
@@ -64,7 +76,7 @@ const yil = new Date().getFullYear();
     <slot />
   </main>
 
-  <footer class="alt">
+  <footer class="alt" lang={cerceveDili}>
     <div class="kabuk alt__ic">
       <div>
         <p class="alt__marka">

@@ -16,9 +16,11 @@ const { frontmatter } = Astro.props;
 const baslik = Astro.props.baslik ?? frontmatter?.baslik ?? frontmatter?.title;
 const aciklama = Astro.props.aciklama ?? frontmatter?.aciklama;
 const ustBaslik = Astro.props.ustBaslik ?? frontmatter?.ustBaslik;
+/* Markdown sayfası frontmatter'da `dil: "en"` yazarak kök `lang`i çeviriyor. */
+const dil = Astro.props.dil ?? frontmatter?.dil ?? 'tr';
 ---
 
-<Temel baslik={baslik} aciklama={aciklama}>
+<Temel baslik={baslik} aciklama={aciklama} dil={dil}>
   <article class="belge-govde kabuk">
     {ustBaslik && <p class="etiket">{ustBaslik}</p>}
     <h1>{baslik}</h1>
